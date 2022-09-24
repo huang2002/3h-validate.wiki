@@ -10,3 +10,4 @@
 - [StringType](StringType)
 - [Type](Type)
 - [types](types)
+- [UnionType](UnionType)

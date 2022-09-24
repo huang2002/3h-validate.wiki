@@ -13,5 +13,6 @@ namespace types {
     const custom: (options?: Partial<CustomTypeOptions>) => CustomType;
     const array: (options?: Partial<ArrayTypeOptions>) => ArrayType;
     const dict: (options?: Partial<DictTypeOptions>) => DictType;
+    const union: (options?: Partial<UnionTypeOptions>) => UnionType;
 }
 ```
