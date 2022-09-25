@@ -29,5 +29,10 @@ class CustomType extends Type<CustomTypeOptions> {
      * @override Type.validate
      */
     validate(value: unknown): void;
+
+    /**
+     * @override Type.clone
+     */
+    clone(): CustomType;
 }
 ```

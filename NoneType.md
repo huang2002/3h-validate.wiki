@@ -34,5 +34,10 @@ class NoneType extends Type<NoneTypeOptions> {
      * @override Type.validate
      */
     validate(value: unknown): void;
+
+    /**
+     * @override Type.clone
+     */
+    clone(): NoneType;
 }
 ```

@@ -46,5 +46,10 @@ class StringType extends Type<StringTypeOptions> {
      * @override Type.validate
      */
     validate(value: unknown): void;
+
+    /**
+     * @override Type.clone
+     */
+    clone(): StringType;
 }
 ```

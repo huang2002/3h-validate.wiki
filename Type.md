@@ -23,6 +23,11 @@ declare abstract class Type<OptionsType extends {} = {}> {
     abstract validate(value: unknown): void;
 
     /**
+     * Create a new validator from this one.
+     */
+    abstract clone(): Type<OptionsType>;
+
+    /**
      * Tells whether the given value is valid.
      * (Using {@link validate} internally.)
      */

@@ -57,5 +57,10 @@ class DictType extends Type<DictTypeOptions> {
      * @override Type.validate
      */
     validate(value: unknown): void;
+
+    /**
+     * @override Type.clone
+     */
+    clone(): DictType;
 }
 ```

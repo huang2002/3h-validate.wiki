@@ -1,0 +1,6 @@
+# Specification
+
+```ts
+class Specification {
+}
+```

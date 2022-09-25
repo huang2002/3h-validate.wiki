@@ -20,5 +20,10 @@ class AnyType extends Type<{}> {
      * @override Type.validate
      */
     validate(value: unknown): void;
+
+    /**
+     * @override Type.clone
+     */
+    clone(): AnyType;
 }
 ```

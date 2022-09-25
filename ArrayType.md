@@ -49,5 +49,10 @@ class ArrayType extends Type<ArrayTypeOptions> {
      * @override Type.validate
      */
     validate(value: unknown): void;
+
+    /**
+     * @override Type.clone
+     */
+    clone(): ArrayType;
 }
 ```

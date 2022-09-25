@@ -32,5 +32,10 @@ class UnionType extends Type<UnionTypeOptions> {
      * @override Type.validate
      */
     validate(value: unknown): void;
+
+    /**
+     * @override Type.clone
+     */
+    clone(): UnionType;
 }
 ```
